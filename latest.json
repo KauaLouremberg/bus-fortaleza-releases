@@ -1,21 +1,21 @@
 {
-  "version": "3.0.2",
-  "versionCode": 30002,
-  "tag": "v3.0.2",
-  "publishedAt": "2026-12-01T17:23:01.227Z",
-  "changelog": "v3.0.2: painel inferior arrastável sem botão Ocultar, busca completa de todos os ônibus no GPS por sentido (corrigindo limite de 2 veículos) e consulta imediata de tempo real ao abrir a linha.",
+  "version": "3.1.0",
+  "versionCode": 30100,
+  "tag": "v3.1.0",
+  "publishedAt": "2026-12-02T18:18:39.492Z",
+  "changelog": "v3.1.0: tela de horários por linha; barra de busca de linhas e paradas no mapa; botões Avisar e Passou em cada chegada; a linha abre no sentido da sua parada; fim do loop entre parada e linha; atualização imediata ao voltar para o app e correção de ônibus que não apareciam no GPS.",
   "assets": {
     "arm64-v8a": {
-      "name": "BusFortaleza-v3.0.2-arm64-v8a.apk",
-      "url": "https://github.com/KauaLouremberg/bus-fortaleza-releases/releases/download/v3.0.2/BusFortaleza-v3.0.2-arm64-v8a.apk",
-      "sizeBytes": 48546746,
-      "sha256": "f93db490c13afb87ad8b40fa6460ee1ef94d515e6a9d725595085916bc88e232"
+      "name": "BusFortaleza-v3.1.0-arm64-v8a.apk",
+      "url": "https://github.com/KauaLouremberg/bus-fortaleza-releases/releases/download/v3.1.0/BusFortaleza-v3.1.0-arm64-v8a.apk",
+      "sizeBytes": 48579554,
+      "sha256": "6bd5935bb55a9dd80c4fb8eda7fa9c05be962291b8bd368a6e27229166204460"
     },
     "armeabi-v7a": {
-      "name": "BusFortaleza-v3.0.2-armeabi-v7a.apk",
-      "url": "https://github.com/KauaLouremberg/bus-fortaleza-releases/releases/download/v3.0.2/BusFortaleza-v3.0.2-armeabi-v7a.apk",
-      "sizeBytes": 38469602,
-      "sha256": "6918ba36597e1ec4e58a57eee1cfd84356b131574234d98de9d95a4fa0dd4be1"
+      "name": "BusFortaleza-v3.1.0-armeabi-v7a.apk",
+      "url": "https://github.com/KauaLouremberg/bus-fortaleza-releases/releases/download/v3.1.0/BusFortaleza-v3.1.0-armeabi-v7a.apk",
+      "sizeBytes": 38502410,
+      "sha256": "89c1cd2a0a9fd6d6a1c4613eb33b540286f104022676478407fa0635caea4dde"
     }
   }
 }
